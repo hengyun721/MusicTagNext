@@ -1,0 +1,44 @@
+MusicTagNext — Third-Party Open Source Notices
+==============================================
+
+MusicTagNext bundles and uses the following third-party open-source libraries.
+All trademarks and copyrights belong to their respective owners.
+
+1. .NET 8 Runtime & Desktop Runtime (Microsoft Corporation)
+   License: MIT License
+   URL: https://github.com/dotnet/runtime
+
+2. WPF-UI (Lepo.co / Marcin)
+   License: MIT License
+   URL: https://github.com/lepoco/wpfui
+
+3. CommunityToolkit.Mvvm (Microsoft / .NET Foundation)
+   License: MIT License
+   URL: https://github.com/CommunityToolkit/dotnet
+
+4. ATL.NET (z440.atl.core — Audio Tools Library for .NET)
+   License: MIT License
+   URL: https://github.com/Zeugma440/atldotnet
+
+5. Microsoft.Data.Sqlite & Microsoft.Extensions.DependencyInjection
+   License: MIT License
+   URL: https://github.com/dotnet/efcore
+
+6. SQLitePCLRaw (Eric Sink) & SQLite
+   License: Apache License 2.0 (SQLitePCLRaw) / Public Domain (SQLite)
+   URL: https://github.com/ericsink/SQLitePCL.raw
+
+7. OpenccNetLib
+   License: Apache License 2.0
+   URL: https://github.com/hymcc/OpenccNetLib
+
+8. SixLabors.ImageSharp (v3.1.x)
+   License: Six Labors Split License (Apache License 2.0 for open-source and
+   individuals / organizations meeting the Split License threshold)
+   URL: https://github.com/SixLabors/ImageSharp
+
+9. UTF.Unknown (v2.5.x)
+   License: Mozilla Public License 2.0 (MPL-2.0)
+   URL: https://github.com/CharsetDetector/UTF-unknown
+   Notice: Used as an unmodified library assembly. Source code for UTF.Unknown
+   is publicly available at the upstream URL above under the terms of MPL-2.0.

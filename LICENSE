@@ -1,0 +1,33 @@
+MusicTagNext Software License (All Rights Reserved)
+Copyright (c) 2026 hengyun721. All rights reserved.
+
+1. Scope
+MusicTagNext is currently distributed in binary form only (closed-source).
+This repository hosts official release packages, documentation, and issue
+tracking; it does not grant a license to the software's source code.
+
+2. Permitted Use
+You are granted a non-exclusive, non-transferable, revocable license to
+download and use the official compiled binaries of MusicTagNext free of charge
+for personal, non-commercial audio library management.
+
+3. Restrictions
+Without prior written permission from the author, you may not:
+- Redistribute, repackage, mirror for commercial purposes, or sell this
+  software or any part thereof;
+- Modify, decompile, reverse-engineer, or create derivative works from the
+  compiled binaries, except to the extent expressly permitted by applicable law;
+- Remove or alter any copyright, trademark, or third-party license notices.
+
+4. Third-Party Components & Plugins
+This software incorporates third-party open-source libraries listed in
+THIRD-PARTY-NOTICES.txt, each governed by its own license terms. Optional
+third-party provider plugins placed in the `plugins/` or `providers/` folders
+are independent extensions and remain subject to their respective terms.
+
+5. Disclaimer of Warranty
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR DATA LOSS ARISING FROM THE USE OF
+THIS SOFTWARE. PLEASE BACK UP IMPORTANT AUDIO FILES BEFORE BATCH OPERATIONS.

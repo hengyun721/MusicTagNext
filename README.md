@@ -4,78 +4,189 @@
 
 # MusicTagNext
 
-**现代化、64 位高稳定性 Windows 音频标签管理与批处理工具**
+**现代化、64 位高稳定性 Windows 音频标签管理与批处理工作站**
 
 简体中文 | [English](README_EN.md)
 
 [![Release](https://img.shields.io/github/v/release/hengyun721/MusicTagNext?label=Download&color=0078D4)](https://github.com/hengyun721/MusicTagNext/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-blue)](https://github.com/hengyun721/MusicTagNext/releases/latest)
 [![Runtime](https://img.shields.io/badge/Package-Self--Contained%20(.NET%208)-brightgreen)](https://github.com/hengyun721/MusicTagNext/releases/latest)
+[![Languages](https://img.shields.io/badge/UI-简%20%7C%20繁%20%7C%20EN-teal)](https://github.com/hengyun721/MusicTagNext/releases/latest)
 [![License](https://img.shields.io/badge/License-Proprietary%20(Free%20Personal%20Use)-lightgrey)](LICENSE)
+
+[实机演示](#-实机演示) · [功能全景](#-功能全景) · [国内与国际音乐源](#-内置与扩展音乐源) · [界面截图](#-界面截图) · [下载与升级](#-下载与使用) · [常见问题](#-常见问题-faq)
 
 </div>
 
-> **说明**：本仓库为 MusicTagNext 官方**闭源发行与问题反馈仓库**（暂不开源），仅存放文档、更新日志、许可声明与 Releases 安装包。请前往 [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新版本。
+> **仓库说明**：本仓库为 MusicTagNext 官方**闭源发行与问题反馈仓库**（暂不开源），仅存放说明文档、更新日志、许可声明与 Releases 独立免环境安装包。请前往 [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新版本。
 
 ---
 
-## ✨ 核心特性
+## 🎬 实机演示
 
-- **开箱即用 · 64 位原生体验**：独立免环境版（Self-Contained），无需预装 .NET 运行库，解压即用；基于 WPF-UI，原生支持浅色/深色主题与自定义顶部工具栏。
-- **18 种音频格式 + 扩展标签**：支持 FLAC、WAV、DSD (DSF/DFF)、MP3、M4A/ALAC、AAC、OGG、OPUS、APE、WV、AIFF、WMA 等，支持 `PUBLISHER`、`ISRC`、`BPM`、`COPYRIGHT` 及自定义扩展字段，自动修复 WAV RIFF 日/中文乱码。
-- **批量封面九宫格画廊**：多选曲目时自动展示 2×2 / 3×3 九宫格缩略图；独立画廊支持按有图/缺图/低清 `<600px` 筛选，勾选子集后批量替换、补缺、同步或仅改封面类型，**绝不串图**。
-- **批量歌词逐曲翻页编辑器**：默认展开可折叠曲目导航侧边栏，支持快捷键 `Alt+←/→`、`Ctrl+PageUp/PageDown` 快速翻页、跨页草稿自动保留、单曲在线搜词与按改动精准保存，同时内置整批 LRC 清洗/时间轴平移/简繁转换工具。
-- **多源并发在线搜索 & 自动匹配**：支持多区 iTunes（高清原图直出）、MusicBrainz / Cover Art Archive、Deezer、LRCLIB、VGMdb、Last.fm、Discogs、Spotify、Tidal，并支持 `plugins/` 插件热重载与 `providers/` JSON 扩展源。
-- **智能按需历史快照 & 完整撤销**：内置 SQLite 历史快照与多步 `Ctrl+Z / Ctrl+Y` 撤销；纯改文字/歌词/音轨号时 **0 封面缓存占用**，仅封面变动时去重缓存并自动回收孤立文件。
-- **全套批处理与音频分析**：文件名 ↔ 标签互转（模板/正则实时冲突检测）、单曲手动重命名、音轨/碟片号规范化、编码乱码修复、外部图片查看器接口、可选内置音频频谱分析查看器（默认关闭，仅频谱分析无音频播放）。
-- **简体中文 / 繁體中文 / English 三语全界面适配**：100% 覆盖主界面与所有弹窗，支持免重启即时切换。
+以下动图录制自真实 7 首无标签无损音轨（含 96 kHz / 24-bit Hi-Res FLAC 与 44.1 kHz WAV），完整展示 **导入曲库 → 多源实时并发搜索 → 后台批量自动匹配（7 首全部命中）→ 封面九宫格画廊 → 批量歌词逐曲翻页 → 真实音频频谱分析 → 深色主题与语言热切换**：
+
+<div align="center">
+  <img src="assets/demo-showcase.gif" alt="MusicTagNext Live Demo" width="960" />
+</div>
 
 ---
 
-## 🖼️ 界面预览
+## ✨ 功能全景
 
-| 主界面 · 多选封面九宫格拼贴 | 批量封面九宫格管理画廊 |
-| :---: | :---: |
-| ![Main Nine-Grid](assets/main-ninegrid.png) | ![Batch Cover Gallery](assets/cover-gallery.png) |
+### 1. 音频格式与完整元数据引擎
+- **18 种音频格式支持**：基于 `ATL.NET`，原生读写 `FLAC`、`WAV`、`DSD (DSF / DFF)`、`MP3`、`M4A / ALAC`、`AAC`、`OGG`、`OPUS`、`APE`、`WavPack (WV)`、`AIFF`、`WMA`、`MPC`、`TTA` 等常见与高规格无损格式。
+- **扩展与自定义标签**：除标题、艺术家、专辑、专辑艺术家、年份、音轨号、碟片号、流派、作曲、作词、备注外，原生支持 `PUBLISHER`、`ISRC`、`BPM`、`COPYRIGHT` 及任意自定义键值对标签。
+- **编码与细节修正**：自动纠正 WAV RIFF 标签中的日/中文乱码；流派输入框支持自动联想曲库中已有的流派，避免误丢或重复拼写。
+- **单曲精准控制 & 批量队列并存**：既支持针对单曲执行「保存此曲目 / 放弃修改 / 撤回上次保存」，也支持多选批量编辑、全局保存与全库多步撤销/重做（`Ctrl+Z / Ctrl+Y`）。
 
-| 批量歌词逐曲翻页编辑器 | 深色主题 · 主界面 |
-| :---: | :---: |
-| ![Paged Lyric Editor](assets/paged-lyrics.png) | ![Dark Theme](assets/main-dark.png) |
+### 2. 高效曲库浏览与非阻塞后台任务
+- **多维度筛选与定制**：支持全字段多列排序、快捷状态筛选（全部 / 已修改 / 缺封面 / 缺歌词 / 存在异常）、自定义显示列与自定义顶部工具栏。
+- **多目录管理与智能扫描过滤**：支持增删多个曲库目录；可按扩展名、单文件体积上限、最短时长以及“自动忽略含视频轨的 MP4”进行过滤，避免大文件重复卡死，并可在底栏「已跳过文件」标签页透明查看跳过原因。
+- **随时可取消的后台任务抽屉**：所有扫描、保存、自动匹配与批处理任务均在后台非阻塞运行，实时展示阶段进度与失败诊断，支持单任务或一键全部取消，并保留取消前已完成曲目的改动与历史记录。
 
-| 多源提供者与插件诊断（English UI） | English Main Interface |
+### 3. 多源并发在线搜索 & 智能自动匹配
+- **实时流式并发搜索**：同时向全部已启用源发起检索，各源状态以胶囊实时刷新、候选结果按综合匹配度动态排序，绝不因某个海外慢源超时而阻断其他源。
+- **高速稳定的批量自动匹配**：支持逐字段配置写入策略（覆盖 / 仅补缺 / 跳过）与最低置信度阈值；内置**批次级坏源自动熔断器**（连续失败/超时自动跳过该源）与 **≥90% 高置信度早停宽限窗**，大幅缩短整批匹配耗时。
+- **双语歌词自动对齐**：检索带翻译的同步歌词时自动整理为「一句原文 + 一句译文」对照呈现，并支持一键切换双语 / 仅原文 / 仅译文。
+
+### 4. 批量封面九宫格画廊与封面工具
+- **多选九宫格拼贴**：主界面选中多首曲目时，左侧详情面板自动生成 2×2 / 3×3 封面拼贴概览，一眼分辨整批曲目封面是否统一或缺失。
+- **独立九宫格画廊**：以卡片墙展示每首曲目的实际图片格式、分辨率与体积，支持按「全部 / 仅有封面 / 仅缺封面 / 低清 `<600px`」一键筛选；所有操作（替换本地图、仅补缺、追加附图、在线搜封面、同步主图、修改封面类型、批量导出、清空）均**严格仅作用于勾选子集，绝不误改未勾选曲目**。
+- **封面查看与优化**：封面预览直接显示图片格式、分辨率、体积与宽高比；支持调用系统默认或自定义**外部图片查看器**打开原图，并支持按设定分辨率与 KB 上限批量压缩封面体积。
+
+### 5. 批量歌词逐曲翻页编辑器
+- **可折叠左侧曲目导航栏**：多选打开歌词编辑器默认展开曲目清单，支持 `Alt+←/→`、`Ctrl+PageUp/PageDown` 快速翻页、跨页草稿自动保留、单曲在线搜词与按改动精准保存。
+- **整批 LRC 清洗工具箱**：内置导入/导出 `.lrc`、删除头部元信息标签、删除空行、规范 2 位时间戳、时间轴毫秒平移、去除时间轴、正则查找替换与 OpenCC 简繁转换。
+
+### 6. 全套批处理工具箱
+- **文件名 ↔ 标签互转 & 单曲重命名**：支持灵活模板与正则表达式提取标签或批量重命名文件（含伴随 `.lrc` 同步重命名），提供修改前后实时预览与重名冲突检测；另支持单曲快捷手动重命名。
+- **音轨号 / 碟片号规范化**：自动拆分修复 `01/03`、`1 of 3` 及 FLAC 粘连字段，支持自由选择补零风格（`1` 或 `01`）、去除总数或按当前列表排序一键重排 `1/N ~ N/N`。
+- **编码乱码修复**：针对 Shift-JIS、GBK、Big5、Windows-1252 等历史遗留乱码，提供多编码转换结果实时预览与一键修复。
+- **简繁中文转换（OpenCC）**：支持对选中曲目的标签、歌词或文件名进行简→繁、繁→简、简→台标准转换。
+
+### 7. 智能历史快照 & 可选音频频谱分析
+- **SQLite WAL 历史快照与智能缓存**：每次保存与自动匹配自动留存全字段历史版本，支持对比修改记录与封面规格并一键回滚；采用**智能按需封面缓存**——纯修改文字/歌词/音轨号时写入 **0 字节**封面缓存，仅封面变动时按哈希去重缓存并自动回收孤立缓存文件。
+- **内置音频频谱分析查看器（可选，默认关闭）**：专为无损真伪鉴别设计（本软件定位纯标签与元数据处理，**不包含音频播放功能**）。WAV / AIFF 原生零依赖解码，FLAC / MP3 / DSD / M4A 等自动调用本机 FFmpeg 解码；提供 4 种专业色谱（经典热力图 / SoX / Inferno / 灰度）、可调 FFT 窗长（1024 / 2048 / 4096）、光标悬停实时读数（时间 / 频率 kHz / 能量 dB）与高清 PNG 导出。
+
+### 8. 原生外观、三语适配与绿色便携
+- 基于 `.NET 8 LTS + WPF-UI`，原生支持浅色 / 深色 / 跟随系统主题，支持**简体中文 / 繁體中文 / English** 100% 全界面免重启热切换。
+- 绿色便携架构：所有设置、缓存、日志与历史数据库集中存放在程序同级 `data/` 目录，无注册表残留。
+
+---
+
+## 🌐 内置与扩展音乐源
+
+### 随包预装：国内音乐源插件（`plugins/MusicTagNext.Providers.China.dll`）
+
+为了开箱即可高效匹配华语、日系 ACG 及主流流媒体曲库，官方发行压缩包已在 `plugins/` 目录中**预装了独立解耦的国内音乐源插件** `MusicTagNext.Providers.China.dll`：
+
+| 提供者 | 综合标签 | 封面规格特点 | 歌词能力 | 默认状态 |
+| :--- | :---: | :--- | :--- | :---: |
+| **网易云音乐** | ✅ | 高清原生专辑封面 | 同步 LRC + 双语翻译歌词 | 默认启用 |
+| **QQ 音乐** | ✅ | 高清专辑封面 | 同步 LRC + 双语翻译歌词 | 默认启用 |
+| **酷狗音乐** | ✅ | 优先获取原生高清/母带原图（避免虚标拉伸） | 同步歌词 | 默认启用 |
+| **酷我音乐** | ✅ | 高清专辑封面 | 同步歌词 | 默认启用 |
+
+- **完全解耦 · 自由插拔**：该插件通过标准 `IMetadataProvider` 接口动态加载，**未硬编码进主程序**。您可以在「设置 → 标签源与插件诊断」中逐一启用/禁用、调整匹配优先级、执行连通性测速或一键热重载；若不需要国内源，直接删除 `plugins/MusicTagNext.Providers.China.dll` 即可彻底移除，不影响软件任何核心功能。
+- **使用说明**：国内源插件通过第三方公开接口检索曲目元数据，仅供个人本地音频库整理使用；实际检索速度与命中率受网络环境与上游接口策略影响。
+
+### 内置国际源与扩展机制
+
+| 类型 | 提供者 | 能力范围 | 配置要求 |
+| :--- | :--- | :--- | :--- |
+| **内置公开源** | **iTunes (Apple)** | 标签 + 多区高清原图直出 | 免配置（默认启用） |
+| **内置公开源** | **MusicBrainz / Cover Art Archive** | 精准专辑/音轨元信息 + 官方高清封面库 | 免配置（默认启用） |
+| **内置公开源** | **LRCLIB** | 开源社区同步/纯文本歌词库 | 免配置（默认启用） |
+| **内置公开源** | **Deezer** | 欧美/国际流媒体标签与高清封面 | 免配置（按需勾选） |
+| **内置公开源** | **VGMdb** | ACG / 游戏原声 / 日系专辑资料 | 免配置（受地区网络影响，按需勾选） |
+| **可选国际源** | **Last.fm / Discogs / Spotify / Tidal** | 国际曲库标签、流派与封面 | 在设置中填写个人 API 凭据后启用 |
+| **自定义扩展** | `plugins/*.dll` · `providers/*.json` | 支持第三方 C# 插件或声明式 JSON 源 | 放入目录后在设置页一键热重载 |
+
+---
+
+## 🖼️ 界面截图
+
+| 主界面 · 多选封面九宫格拼贴（浅色） | 原生深色主题 · 高规格无损详情 |
 | :---: | :---: |
-| ![Providers & Plugins](assets/providers-en.png) | ![English UI](assets/main-en.png) |
+| ![Main Nine-Grid](assets/main-ninegrid.png) | ![Dark Theme](assets/main-dark.png) |
+
+| 多源实时并发搜索（含 4 个国内源 + 国际源） | 封面在线搜索画廊（直接展示高清缩略图与规格） |
+| :---: | :---: |
+| ![Live Multi-Source Search](assets/search-tags-live.png) | ![Cover Search Gallery](assets/search-cover-gallery.png) |
+
+| 批量封面九宫格管理画廊 | 批量歌词逐曲翻页编辑器 |
+| :---: | :---: |
+| ![Batch Cover Gallery](assets/cover-gallery.png) | ![Paged Lyric Editor](assets/paged-lyrics.png) |
+
+| 真实 96 kHz / 24-bit FLAC 音频频谱分析 | 标签源优先级与国内插件诊断 |
+| :---: | :---: |
+| ![Real FLAC Spectrogram](assets/spectrogram.png) | ![Providers & China Plugin](assets/providers-zh.png) |
+
+---
+
+## ⌨️ 常用快捷键
+
+| 快捷键 | 功能说明 |
+| :--- | :--- |
+| `Ctrl + S` | 保存所有已修改曲目的标签 |
+| `Ctrl + Z` / `Ctrl + Y` | 撤销 / 重做上一次标签修改或重命名操作 |
+| `Ctrl + F` | 定位到顶部曲目筛选框 |
+| `F5` | 重新扫描已配置的音乐目录 |
+| `Alt + ←` / `Alt + →` | 批量歌词编辑器中切换上一首 / 下一首曲目 |
+| `Ctrl + PageUp` / `Ctrl + PageDown` | 批量歌词编辑器中快速翻页切换曲目 |
 
 ---
 
 ## 📦 下载与使用
 
-1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新版 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.0.1-win-x64-standalone.zip`）。
-2. 建议核对同页提供的 `SHA256SUMS.txt` 校验值。
-3. 解压到任意具备读写权限的目录（避免放在 `C:\Program Files` 等受保护目录），双击 `MusicTagNext.exe` 即可运行。
-4. 所有用户配置、历史记录与缓存均便携保存在程序同级 `data/` 目录下，绿色无注册表污染。
+1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新独立免环境包 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.0.1-win-x64-standalone.zip`）。
+2. 建议核对同页提供的 `SHA256SUMS.txt` 校验值确保文件完整。
+3. 解压到任意具备读写权限的目录（请勿直接解压到 `C:\Program Files` 等受系统权限保护的目录），双击 `MusicTagNext.exe` 即可使用。
+4. **如何无损升级**：下载新版压缩包后，将除 `data/` 以外的文件覆盖旧目录（或把旧目录的 `data/` 复制到新版目录），即可无缝继承所有设置、目录列表与历史快照。
 
 ### 系统要求
 - **操作系统**：Windows 10 (1809+) 或 Windows 11，64 位 (`x64`)
-- **运行库**：无需额外安装（已内置 .NET 8 独立运行时）
-- **可选组件**：如需对 FLAC / MP3 / DSD 等压缩格式查看音频频谱图，安装 FFmpeg 并配置路径即可（WAV / AIFF 无需 FFmpeg 原生支持）。
+- **运行环境**：无需预装 .NET 运行库（已内置 `.NET 8` 独立运行时）
+- **可选组件**：如需对 FLAC / MP3 / DSD / M4A 等格式使用音频频谱查看器，本机安装 `FFmpeg` 即可自动识别（也可在设置中手动指定 `ffmpeg.exe` 路径；WAV / AIFF 无需 FFmpeg 即可原生分析）。
 
 ---
 
-## 🧩 插件扩展目录
+## ❓ 常见问题 (FAQ)
 
-- `plugins/`：放置符合 `MusicTagNext.Abstractions` 规范的第三方 `.dll` 提供者插件，可在「设置 → 标签源与插件诊断」中一键热重载。
-- `providers/`：放置声明式 `.json` 源配置文件（首次启动会自动生成示例模板）。
+<details>
+<summary><b>1. 为什么菜单里默认看不到或需要确认才能打开“音频频谱查看器”？</b></summary>
+
+频谱查看器属于面向发烧友的可选高级分析工具，默认设为关闭以保持界面清爽。可在「批量处理工具 / 顶部更多菜单 → 音频频谱查看器」首次点击时一键启用，或在「设置 → 常规与外观」中随时开关。
+</details>
+
+<details>
+<summary><b>2. 如何调整、禁用或彻底移除随包内置的国内音乐源插件？</b></summary>
+
+打开「设置 → 标签源与插件诊断」，即可看到由 `MusicTagNext.Providers.China.dll` 加载的网易云音乐、QQ 音乐、酷狗音乐、酷我音乐，可单独取消勾选或上下调整优先级；若希望彻底移除，关闭软件后删除程序目录下 `plugins/MusicTagNext.Providers.China.dll` 即可。
+</details>
+
+<details>
+<summary><b>3. 扫描目录时为什么部分超大文件或视频 MP4 没有出现在列表中？</b></summary>
+
+为避免误扫电影或超大归档文件导致卡顿，软件内置了扫描保护规则（默认过滤含视频轨的 MP4、超短音频及超大文件）。您可以点击底栏状态条展开抽屉，在「已跳过文件」标签页查看具体被跳过的文件与原因，或在「设置 → 文件扫描过滤」中自定义上限阈值。
+</details>
+
+<details>
+<summary><b>4. 如何用系统照片或第三方看图软件查看高清原图封面？</b></summary>
+
+在「设置 → 封面与歌词规则」中可配置首选图片查看方式（内置查看器 / 系统默认 / 指定外部看图程序路径）；封面预览窗口与在线搜索预览栏也均提供「用外部程序打开」快捷按钮。
+</details>
 
 ---
 
 ## 💬 问题反馈与建议
 
-欢迎在 [**Issues**](https://github.com/hengyun721/MusicTagNext/issues) 提交 Bug 反馈或功能建议。如遇异常，请附上程序目录下 `data/logs/` 中最新的日志片段以便定位。
+欢迎在 [**Issues**](https://github.com/hengyun721/MusicTagNext/issues) 提交 Bug 反馈或功能建议。如遇异常，请附上程序目录下 `data/logs/` 中最新的日志片段以便快速定位。
 
 ---
 
 ## 📄 许可协议与第三方声明
 
-- 本软件当前为闭源免费软件（个人非商业免费使用），详见 [LICENSE](LICENSE)。
+- 本软件当前为闭源免费软件（仅限个人非商业免费使用），详见 [LICENSE](LICENSE)。
 - 本软件使用的第三方开源组件及许可声明详见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。

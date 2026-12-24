@@ -34,7 +34,7 @@
 
 ## 📦 Download & Quick Start
 
-1. Download `MusicTagNext-v1.0.0-win-x64-standalone.zip` from [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest).
+1. Download the latest `MusicTagNext-v*-win-x64-standalone.zip` (current: `MusicTagNext-v1.0.1-win-x64-standalone.zip`) from [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest).
 2. Verify checksum against `SHA256SUMS.txt`.
 3. Extract to any writable folder and run `MusicTagNext.exe`. All settings, history, and cache stay portable inside `data/`.
 

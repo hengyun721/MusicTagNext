@@ -50,7 +50,7 @@
 
 ## 📦 下载与使用
 
-1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载 `MusicTagNext-v1.0.0-win-x64-standalone.zip`。
+1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新版 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.0.1-win-x64-standalone.zip`）。
 2. 建议核对同页提供的 `SHA256SUMS.txt` 校验值。
 3. 解压到任意具备读写权限的目录（避免放在 `C:\Program Files` 等受保护目录），双击 `MusicTagNext.exe` 即可运行。
 4. 所有用户配置、历史记录与缓存均便携保存在程序同级 `data/` 目录下，绿色无注册表污染。

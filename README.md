@@ -140,10 +140,10 @@
 
 ## 📦 下载与使用
 
-1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新独立免环境包 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.0.1-win-x64-standalone.zip`）。
+1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新独立免环境包 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.0.2-win-x64-standalone.zip`）。
 2. 建议核对同页提供的 `SHA256SUMS.txt` 校验值确保文件完整。
-3. 解压到任意具备读写权限的目录（请勿直接解压到 `C:\Program Files` 等受系统权限保护的目录），双击 `MusicTagNext.exe` 即可使用。
-4. **如何无损升级**：下载新版压缩包后，将除 `data/` 以外的文件覆盖旧目录（或把旧目录的 `data/` 复制到新版目录），即可无缝继承所有设置、目录列表与历史快照。
+3. 解压到任意具备读写权限的目录（请勿直接解压到 `C:\Program Files` 等受系统权限保护的目录），根目录保持整洁（`MusicTagNext.exe`、`bin/`、`plugins/`、`providers/`），直接双击 `MusicTagNext.exe` 即可使用。
+4. **如何无损升级**：建议将新版解压至新目录，然后把旧目录中的 `data/` 文件夹完整复制到新版根目录（即可无缝继承所有设置、目录列表与历史快照，避免 `v1.0.1` 及更早版本根目录残留旧 DLL）。
 
 ### 系统要求
 - **操作系统**：Windows 10 (1809+) 或 Windows 11，64 位 (`x64`)

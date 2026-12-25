@@ -139,10 +139,10 @@ Out of the box, official releases bundle a **decoupled external plugin** (`plugi
 
 ## 📦 Download & Quick Start
 
-1. Download the latest standalone archive `MusicTagNext-v*-win-x64-standalone.zip` (current: `MusicTagNext-v1.0.1-win-x64-standalone.zip`) from [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest).
+1. Download the latest standalone archive `MusicTagNext-v*-win-x64-standalone.zip` (current: `MusicTagNext-v1.0.2-win-x64-standalone.zip`) from [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest).
 2. Verify integrity using `SHA256SUMS.txt`.
-3. Extract to any writable folder (avoid protected locations like `C:\Program Files`) and launch `MusicTagNext.exe`.
-4. **Upgrading cleanly**: Overwrite all files except your `data/` folder (or copy `data/` into the new release folder) to keep all settings, folder roots, and tag history intact.
+3. Extract to any writable folder (avoid protected locations like `C:\Program Files`) — the root directory stays clean (`MusicTagNext.exe`, `bin/`, `plugins/`, `providers/`) — and launch `MusicTagNext.exe`.
+4. **Upgrading cleanly**: Extract the new release into a fresh folder and copy your existing `data/` folder into the new root directory to keep all settings, folder roots, and tag history intact without leaving stale legacy DLLs behind.
 
 ### System Requirements
 - **OS**: Windows 10 (1809+) or Windows 11 (`x64`)

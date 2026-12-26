@@ -24,7 +24,7 @@
 
 ## 🎬 实机演示
 
-以下动图录制自真实 7 首无标签无损音轨（含 96 kHz / 24-bit Hi-Res FLAC 与 44.1 kHz WAV），完整展示 **导入曲库 → 多源实时并发搜索 → 后台批量自动匹配（7 首全部命中）→ 封面九宫格画廊 → 批量歌词逐曲翻页 → 真实音频频谱分析 → 深色主题与语言热切换**：
+以下动图录制自 `v1.2.0` 实机运行环境与真实 7 首无标签无损音轨（5 首 96 kHz / 24-bit Hi-Res FLAC + 2 首 44.1 kHz WAV），完整展示 **导入无标签曲库 → 多源实时并发搜索 → 新版自动匹配配置与后台批量命中（7/7 含封面与歌词）→ 3×3 封面拼贴与九宫格画廊 → 批量歌词逐曲翻页 → 外观个性化设置 → 深色青绿主题与封面径向微柔光 → 96 kHz / 44.1 kHz 批量频谱对比 → 英文深色紫罗兰热切换**：
 
 <div align="center">
   <img src="assets/demo-showcase.gif" alt="MusicTagNext Live Demo" width="960" />
@@ -107,9 +107,13 @@
 
 ## 🖼️ 界面截图
 
-| 主界面 · 多选封面九宫格拼贴（浅色） | 原生深色主题 · 高规格无损详情 |
+| 主界面 · 8 分支菜单与 3×3 封面拼贴（浅色） | 深色青绿主题 · 斑马纹与封面径向微柔光 |
 | :---: | :---: |
 | ![Main Nine-Grid](assets/main-ninegrid.png) | ![Dark Theme](assets/main-dark.png) |
+
+| 外观个性化设置与自动更新（6 色强调色 / 云母 / 密度） | 批量自动匹配配置（源优先级与 Fluent 复选框） |
+| :---: | :---: |
+| ![Appearance Settings](assets/appearance-settings.png) | ![Auto Match](assets/auto-match.png) |
 
 | 多源实时并发搜索（含 4 个国内源 + 国际源） | 封面在线搜索画廊（直接展示高清缩略图与规格） |
 | :---: | :---: |
@@ -119,7 +123,7 @@
 | :---: | :---: |
 | ![Batch Cover Gallery](assets/cover-gallery.png) | ![Paged Lyric Editor](assets/paged-lyrics.png) |
 
-| 真实 96 kHz / 24-bit FLAC 音频频谱分析 | 标签源优先级与国内插件诊断 |
+| 批量 96 kHz / 24-bit 无损音频频谱分析 | 标签源优先级、国内插件与实时连通性诊断 |
 | :---: | :---: |
 | ![Real FLAC Spectrogram](assets/spectrogram.png) | ![Providers & China Plugin](assets/providers-zh.png) |
 

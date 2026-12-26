@@ -24,7 +24,7 @@
 
 ## 🎬 Live Demo
 
-Recorded live on 7 real untagged lossless tracks (including 96 kHz / 24-bit Hi-Res FLAC and 44.1 kHz WAV): **Import Library → Real-Time Multi-Source Search → Background Batch Auto-Match (7/7 matched) → Batch Cover Nine-Grid Gallery → Paged Lyric Editor → Real Hi-Res Audio Spectrogram → Dark Theme & Language Hot-Switching**:
+Recorded live on MusicTagNext `v1.2.0` with 7 real untagged lossless tracks (5 × 96 kHz / 24-bit Hi-Res FLAC + 2 × 44.1 kHz WAV): **Import Untagged Library → Real-Time Multi-Source Search → Redesigned Auto-Match & Background Batch Run (7/7 Matched) → 3×3 Mosaic & Batch Cover Gallery → Paged Lyric Editor → Appearance Personalization → Dark Teal Theme + Radial Cover Ambient Tint → Batch 96 kHz / 44.1 kHz Audio Spectrogram → Live English Dark Violet Hot-Switch**:
 
 <div align="center">
   <img src="assets/demo-showcase.gif" alt="MusicTagNext Live Demo" width="960" />
@@ -106,9 +106,13 @@ Out of the box, official releases bundle a **decoupled external plugin** (`plugi
 
 ## 🖼️ Screenshots
 
-| Main Window · 3×3 Cover Mosaic (Light) | Native Dark Theme · Hi-Res FLAC Inspector |
+| Main Window · 8-Branch Menu & 3×3 Cover Mosaic (Light) | Dark Teal Theme · Zebra Stripes & Radial Cover Ambient Tint |
 | :---: | :---: |
 | ![Main Nine-Grid](assets/main-ninegrid.png) | ![Dark Theme](assets/main-dark.png) |
+
+| Appearance Personalization & Auto-Updater (Accents / Mica / Density) | Redesigned Batch Auto-Match (Provider Priority & Fluent CheckBoxes) |
+| :---: | :---: |
+| ![Appearance Settings](assets/appearance-settings.png) | ![Auto Match](assets/auto-match.png) |
 
 | Real-Time Multi-Source Search (China + International) | Inline Multi-Source Cover Search Gallery |
 | :---: | :---: |
@@ -118,7 +122,7 @@ Out of the box, official releases bundle a **decoupled external plugin** (`plugi
 | :---: | :---: |
 | ![Batch Cover Gallery](assets/cover-gallery.png) | ![Paged Lyric Editor](assets/paged-lyrics.png) |
 
-| Real 96 kHz / 24-bit FLAC Audio Spectrogram | Providers & Plugins Diagnostics (English Dark UI) |
+| Batch 96 kHz / 24-bit Hi-Res Audio Spectrogram | Providers, Plugins & Live Connectivity Diagnostics (English Dark Violet) |
 | :---: | :---: |
 | ![Real FLAC Spectrogram](assets/spectrogram.png) | ![Providers & Plugins](assets/providers-en.png) |
 

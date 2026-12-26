@@ -66,11 +66,11 @@ Recorded live on 7 real untagged lossless tracks (including 96 kHz / 24-bit Hi-R
 
 ### 7. Smart On-Demand History & Optional Audio Spectrogram
 - **SQLite WAL History Snapshots**: Automatically records full-field snapshots before saves and auto-matches, **permanently preserving cover format, pixel resolution, file size, and multi-cover count** even after cached cover images are cleaned or when a save didn't alter artwork. **Zero cover cache bytes are written** when editing text, track numbers, or lyrics only; changed covers are content-deduplicated with automatic orphan garbage collection.
-- **Built-in Audio Spectrogram Viewer (Optional, Off by Default)**: Designed strictly for lossless/Hi-Res quality inspection (**no audio playback module**). Decodes WAV/AIFF natively with zero external dependencies and automatically uses FFmpeg for FLAC, MP3, DSD, M4A, etc. Features 4 colormaps (Classic / SoX / Inferno / Grayscale), selectable FFT sizes (1024/2048/4096), live cursor Time/kHz/dB readout, and high-res PNG export.
+- **Built-in Audio Spectrogram Viewer (Optional, Off by Default)**: Designed strictly for lossless/Hi-Res quality inspection (**no audio playback module**), with **single-track and multi-track batch paging plus one-click batch PNG export (≥1280×680)**. Decodes WAV/AIFF natively with zero external dependencies and automatically uses FFmpeg for FLAC, MP3, DSD, M4A, etc. Features 4 colormaps (Classic / SoX / Inferno / Grayscale), selectable FFT sizes (1024/2048/4096), and live cursor Time/kHz/dB readout.
 
-### 8. Native Themes, 3-Language UI & Portable Design
-- Built on `.NET 8 LTS + WPF-UI` with native Light, Dark, and System theme support, plus 100% full-UI instant hot-switching between **Simplified Chinese, Traditional Chinese, and English**.
-- Fully portable: all settings, logs, caches, and history databases stay cleanly inside the local `data/` folder. **Built-in GitHub Releases Auto-Updater** with silent startup checks, mandatory SHA-256 verification, atomic self-replacement with automatic rollback, and full preservation of user `data/`, `providers/`, and custom plugins.
+### 8. Personalization, 3-Language UI & Portable Design
+- Built on `.NET 8 LTS + WPF-UI` with live Light, Dark, and System theme sync, **6 accent color presets (Classic Blue / Teal / Violet / Amber / Rose / System)**, **window backdrop choices (Mica / MicaAlt / Solid)**, **3 track-list density presets**, optional **zebra striping**, and **soft radial cover ambient tint**; plus 100% full-UI instant hot-switching between **Simplified Chinese, Traditional Chinese, and English** (including 20 localized standard ID3v2 cover types).
+- Fully portable: all settings, logs, caches, and history databases stay cleanly inside the local `data/` folder. **Built-in GitHub Releases Auto-Updater** with silent startup checks, mandatory SHA-256 verification (including elevated re-verification), atomic self-replacement with automatic rollback, and full preservation of user `data/`, `providers/`, and custom plugins.
 
 ---
 
@@ -139,7 +139,7 @@ Out of the box, official releases bundle a **decoupled external plugin** (`plugi
 
 ## 📦 Download & Quick Start
 
-1. Download the latest standalone archive `MusicTagNext-v*-win-x64-standalone.zip` (current: `MusicTagNext-v1.1.0-win-x64-standalone.zip`) from [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest).
+1. Download the latest standalone archive `MusicTagNext-v*-win-x64-standalone.zip` (current: `MusicTagNext-v1.2.0-win-x64-standalone.zip`) from [**Releases**](https://github.com/hengyun721/MusicTagNext/releases/latest).
 2. Verify integrity using `SHA256SUMS.txt`.
 3. Extract to any writable folder (avoid protected locations like `C:\Program Files`) — the root directory stays clean (`MusicTagNext.exe`, `bin/`, `plugins/`, `providers/`) — and launch `MusicTagNext.exe`.
 4. **Upgrading cleanly**:
@@ -158,7 +158,7 @@ Out of the box, official releases bundle a **decoupled external plugin** (`plugi
 <details>
 <summary><b>1. How do I enable the Audio Spectrogram Viewer?</b></summary>
 
-It is turned off by default to keep the interface focused. Click **Batch Tools / More → Audio Spectrogram Viewer** to enable it on first use, or toggle it anytime under **Settings → General & Appearance**.
+It is turned off by default to keep the interface focused. Click **Tools / More → Audio Spectrogram Viewer** to enable it on first use, or toggle it anytime under **Settings → General & Appearance**.
 </details>
 
 <details>

@@ -144,7 +144,7 @@
 
 ## 📦 下载与使用
 
-1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新独立免环境包 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.2.0-win-x64-standalone.zip`）。
+1. 前往 [**Releases 最新版本页**](https://github.com/hengyun721/MusicTagNext/releases/latest) 下载最新独立免环境包 `MusicTagNext-v*-win-x64-standalone.zip`（当前最新：`MusicTagNext-v1.2.1-win-x64-standalone.zip`）。
 2. 建议核对同页提供的 `SHA256SUMS.txt` 校验值确保文件完整。
 3. 解压到任意具备读写权限的目录（请勿直接解压到 `C:\Program Files` 等受系统权限保护的目录），根目录保持整洁（`MusicTagNext.exe`、`bin/`、`plugins/`、`providers/`），直接双击 `MusicTagNext.exe` 即可使用。
 4. **如何无损升级**：

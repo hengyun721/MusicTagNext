@@ -42,3 +42,7 @@ All trademarks and copyrights belong to their respective owners.
    URL: https://github.com/CharsetDetector/UTF-unknown
    Notice: Used as an unmodified library assembly. Source code for UTF.Unknown
    is publicly available at the upstream URL above under the terms of MPL-2.0.
+
+10. Microsoft Edge WebView2 SDK (Microsoft.Web.WebView2)
+    License: Microsoft Software License Terms (WebView2 SDK)
+    URL: https://learn.microsoft.com/microsoft-edge/webview2/
